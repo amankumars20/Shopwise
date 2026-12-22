@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "ecommerce_shopping_network"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

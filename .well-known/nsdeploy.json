@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "ecommerce_shopping_network",
+      "front_man": "orchestrator",
+      "aliases": [
+        "ecommerce_shopping_network",
+        "orchestrator"
+      ],
+      "url": "ecommerce_shopping_network"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

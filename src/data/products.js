@@ -1,0 +1,12 @@
+export const products = [
+  { id: "p101", name: "Wireless Headphones", category: "Electronics", price: 2499, oldPrice: 3299, rating: 4.8, reviews: 124, badge: "Bestseller", emoji: "🎧", color: "lavender", description: "Comfort-fit wireless headphones with rich sound, clear calls and up to 30 hours of battery life.", stock: 18 },
+  { id: "p102", name: "Smart Watch Series 4", category: "Electronics", price: 3999, oldPrice: 4999, rating: 4.6, reviews: 89, badge: "New", emoji: "⌚", color: "mint", description: "Track daily activity, check notifications and monitor your workouts with a bright touch display.", stock: 12 },
+  { id: "p103", name: "Everyday Backpack", category: "Accessories", price: 1299, oldPrice: 1699, rating: 4.7, reviews: 203, badge: "Popular", emoji: "🎒", color: "peach", description: "A lightweight water-resistant backpack with a padded laptop sleeve and practical pockets.", stock: 25 },
+  { id: "p104", name: "Ceramic Coffee Set", category: "Home", price: 899, oldPrice: 1199, rating: 4.5, reviews: 57, badge: "", emoji: "☕", color: "cream", description: "A minimal two-cup ceramic coffee set for slow mornings and relaxed evenings.", stock: 30 },
+  { id: "p105", name: "Running Sneakers", category: "Fashion", price: 2799, oldPrice: 3499, rating: 4.8, reviews: 166, badge: "Top rated", emoji: "👟", color: "blue", description: "Breathable everyday running shoes with cushioned support and a flexible sole.", stock: 9 },
+  { id: "p106", name: "Desk Lamp", category: "Home", price: 1099, oldPrice: 1399, rating: 4.4, reviews: 42, badge: "", emoji: "💡", color: "yellow", description: "Adjustable LED desk lamp with warm and cool light modes for focused work.", stock: 16 },
+  { id: "p107", name: "Classic Sunglasses", category: "Fashion", price: 799, oldPrice: 999, rating: 4.3, reviews: 71, badge: "", emoji: "🕶️", color: "lavender", description: "Lightweight classic-frame sunglasses with UV-protective lenses.", stock: 21 },
+  { id: "p108", name: "Travel Bottle", category: "Accessories", price: 599, oldPrice: 799, rating: 4.6, reviews: 98, badge: "Value pick", emoji: "🧴", color: "mint", description: "Reusable insulated bottle that keeps drinks cool while you are on the move.", stock: 40 }
+];
+
+export const categories = ["All", "Electronics", "Accessories", "Home", "Fashion"];
